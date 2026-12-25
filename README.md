@@ -1,5 +1,9 @@
 # 30 backstory prompts for session zero
 
+[Print the six-page PDF](BackstoryKit.pdf) · [Edit nine character sheets in Markdown](BackstoryKit.md)
+
+Includes a session zero checklist. Written with AI assistance.
+
 By [BackstoryGen](https://backstorygen.com/) · [Open the interactive character sheets](https://backstorygen.com/dnd-backstory-template)
 
 Roll a d6 for a theme and pick one of its five questions. Answer in two sentences. Ask another player to name a witness, then give the GM one thing the witness got wrong.
