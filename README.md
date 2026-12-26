@@ -1,5 +1,7 @@
 # 30 backstory prompts for session zero
 
+[![BackstoryGen Session Zero Kit with a preview of the printable worksheets](kit-cover.jpg)](BackstoryKit.pdf)
+
 [Print the six-page PDF](BackstoryKit.pdf) · [Edit nine character sheets in Markdown](BackstoryKit.md)
 
 Includes a session zero checklist. Written with AI assistance.
