@@ -10,6 +10,8 @@ By [BackstoryGen](https://backstorygen.com/) · [Open the interactive character 
 
 Roll a d6 for a theme and pick one of its five questions. Answer in two sentences. Ask another player to name a witness, then give the GM one thing the witness got wrong.
 
+**Playing with a partner?** Try [Before the First Roll](Before-the-First-Roll.md). Roll once for a shared memory, then take turns deciding who else remembers it and what the GM can bring back tonight.
+
 ## 1. Trades worth keeping
 
 1. You repaired a prison lock so it could open from inside. Who asked you to make the same change at the palace?
