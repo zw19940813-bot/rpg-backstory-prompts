@@ -12,6 +12,8 @@ Roll a d6 for a theme and pick one of its five questions. Answer in two sentence
 
 **Playing with a partner?** Try [Before the First Roll](Before-the-First-Roll.md). Roll once for a shared memory, then take turns deciding who else remembers it and what the GM can bring back tonight.
 
+**Need an antagonist?** Roll three times on [The Villain Has a Point](Villain-Origins.md) for an origin, an order that hurts someone, and a clue your players can act on. Works for solo play too.
+
 ## 1. Trades worth keeping
 
 1. You repaired a prison lock so it could open from inside. Who asked you to make the same change at the palace?
