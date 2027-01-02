@@ -14,6 +14,8 @@ Roll a d6 for a theme and pick one of its five questions. Answer in two sentence
 
 **Need an antagonist?** Roll three times on [The Villain Has a Point](Villain-Origins.md) for an origin, an order that hurts someone, and a clue your players can act on. Works for solo play too.
 
+**Building a world around a character?** Try [One Rule, Three Lives](One-Rule-Three-Lives.md). Give three people a stake in the same rule, then let one of them interrupt a bargain. Includes six rules and a playable ferry scene.
+
 ## 1. Trades worth keeping
 
 1. You repaired a prison lock so it could open from inside. Who asked you to make the same change at the palace?
